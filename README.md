@@ -62,7 +62,7 @@
 
 ### 📈 Currently Working On
 
-- 📦 Building out full ML project portfolio for placements
+- 📦 Building out full ML project portfolio 
 - 💡 Exploring MLOps and model deployment pipelines
 
 ---
