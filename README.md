@@ -41,7 +41,7 @@ flowchart LR
 
 ![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![LLM Agents](https://img.shields.io/badge/LLM%20Agents-4F46E5?style=for-the-badge) ![LLM Evals](https://img.shields.io/badge/LLM%20Evals-7C3AED?style=for-the-badge) ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-6D28D9?style=for-the-badge) ![LoRA Fine-tuning](https://img.shields.io/badge/LoRA%20Fine--tuning-9333EA?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG-2563EB?style=for-the-badge)
 
-**Exploring**
+**AI TECH**
 
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white) ![CrewAI](https://img.shields.io/badge/CrewAI-FF5A50?style=for-the-badge&logo=crewai&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FC521F?style=for-the-badge) ![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
 
